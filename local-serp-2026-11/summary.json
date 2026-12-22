@@ -1,0 +1,119 @@
+{
+ "repeat_same_request": {
+  "pairs": 50,
+  "url": [
+   82,
+   50
+  ],
+  "domain": [
+   87,
+   50
+  ],
+  "pack": [
+   91,
+   50
+  ]
+ },
+ "desktop_vs_mobile": {
+  "pairs": 25,
+  "url": [
+   68,
+   25
+  ],
+  "domain": [
+   74,
+   25
+  ],
+  "pack": [
+   99,
+   25
+  ]
+ },
+ "nyc_area": {
+  "pairs": 30,
+  "url": [
+   24,
+   30
+  ],
+  "domain": [
+   51,
+   30
+  ],
+  "pack": [
+   2,
+   30
+  ]
+ },
+ "city_vs_city": {
+  "pairs": 100,
+  "url": [
+   2,
+   100
+  ],
+  "domain": [
+   31,
+   100
+  ],
+  "pack": [
+   0,
+   100
+  ]
+ },
+ "country_vs_city": {
+  "pairs": 50,
+  "url": [
+   2,
+   50
+  ],
+  "domain": [
+   22,
+   50
+  ],
+  "pack": [
+   2,
+   50
+  ]
+ },
+ "per_query_city": {
+  "coffee shop": {
+   "url": 0,
+   "domain": 21,
+   "pack": [
+    0,
+    20
+   ]
+  },
+  "dentist near me": {
+   "url": 0,
+   "domain": 29,
+   "pack": [
+    0,
+    20
+   ]
+  },
+  "personal injury lawyer": {
+   "url": 0,
+   "domain": 25,
+   "pack": [
+    0,
+    20
+   ]
+  },
+  "pizza near me": {
+   "url": 0,
+   "domain": 38,
+   "pack": [
+    0,
+    20
+   ]
+  },
+  "plumber": {
+   "url": 12,
+   "domain": 41,
+   "pack": [
+    0,
+    20
+   ]
+  }
+ }
+}
