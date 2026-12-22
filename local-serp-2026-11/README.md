@@ -53,6 +53,10 @@ python3 analyze.py
 
 `resolve.py` finds the destination of results that Google returned only as redirect links.
 
+## The misspelled city
+
+`misspelled-city/` holds one more response, for "plumber" with the location `Denvr,Colorado,United States`. The API returned HTTP 200 and charged the request. The local pack had two Colorado plumbers and one with no address. The top 10 had plumbers in Atlanta and Ohio. This response is not one of the 125, and `analyze.py` does not read it.
+
 ## Changes to the raw data
 
 We replaced the email addresses in the result snippets (12 places) with `[email redacted]`. The figures do not use the snippets. The rest of each response is as the API returned it.
